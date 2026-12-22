@@ -89,3 +89,9 @@ table.persum{margin-top:10px;font-size:13px}table.persum th{background:#777;font
 @media print{.dtop{display:none!important}}
 
 .perw{display:block}.srvi .perw{margin:0 6px 6px 40px}.srvi .perS{margin:0}.perc{display:flex;gap:6px;margin-top:6px;flex-wrap:wrap}.perc .pert{flex:2 1 160px;min-width:0}.perc .pern{flex:1 1 110px;min-width:0}.perc input{padding:7px 9px;font-size:14px;border-color:var(--r)}
+
+.plhint{font-weight:500;color:#777;font-size:12px}
+.plagas{display:flex;flex-wrap:wrap;gap:7px;margin:4px 0 6px}
+.plchip{border:1.5px solid #ccc;background:#fff;color:#222;border-radius:20px;padding:8px 13px;min-height:40px;font:inherit;font-size:14px;font-weight:500;cursor:pointer;line-height:1.2;-webkit-tap-highlight-color:transparent;transition:background .12s,color .12s,border-color .12s}
+.plchip.on{background:var(--r);color:#fff;border-color:var(--r);font-weight:700;box-shadow:0 2px 6px #c8102e33}
+#plotraW{margin:6px 0 4px}
